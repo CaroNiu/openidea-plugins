@@ -1,0 +1,16 @@
+plugins/caro.nba-live-score.toml
+  h_c2e12615655313 1-6
+publishers/caro.toml
+  h_c2e12615655313 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ec2ef5a48a3cef17e38240422fdf20acb46f9345",
+  "prompts": {},
+  "humans": {
+    "h_c2e12615655313": {
+      "author": "JMS\\caro.niu <caro.niu@jtexpress.com>"
+    }
+  }
+}
