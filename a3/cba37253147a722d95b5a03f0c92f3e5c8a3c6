@@ -1,0 +1,19 @@
+plugins/caro.nba-live-score.toml
+  s_be6a0df5a778d1::t_b91818624b5961 7-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a3cba37253147a722d95b5a03f0c92f3e5c8a3c6",
+  "prompts": {},
+  "sessions": {
+    "s_be6a0df5a778d1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c96563ca-5805-4c77-806c-cfeb4f6f3e83",
+        "model": "glm-5.4"
+      },
+      "human_author": "JMS\\caro.niu <caro.niu@jtexpress.com>"
+    }
+  }
+}
